@@ -1,6 +1,5 @@
-env
-.vscode
-__pycache__
-.ipynb_checkpoints
-checkpoints
-output
+venv/
+temp/
+__pycache__/
+*.pyc
+vox-cpk.pth.tar

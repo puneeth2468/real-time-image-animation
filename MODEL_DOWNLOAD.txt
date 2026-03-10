@@ -1,0 +1,7 @@
+The pretrained model vox-cpk.pth.tar is not included in this repository
+because it is larger than GitHub’s 100MB limit.
+
+Download it from:
+https://github.com/AliaksandrSiarohin/first-order-model
+
+Place it in the root directory of the project.
